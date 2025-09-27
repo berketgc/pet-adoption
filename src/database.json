@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "Ad":"Boncuk",
+        "tür":"kedi",
+        "ırk":"sarman",
+        "yas":2,
+        "img":"sarman.jpg",
+        "telefon":"0532..45.....",
+        "eposta":"boncuk@sahiplen.com"
+    },
+
+    {
+        "id": 2,
+        "Ad":"Cimbom",
+        "tür":"köpek",
+        "ırk":"golden-retriewer",
+        "yas":8,
+        "img":"golden.jpg",
+        "telefon":"0539..434.....",
+        "eposta":"cimbom@sahiplen.com"
+    },
+
+    {
+        "id":3 ,
+        "Ad":"Beyaz",
+        "tür":"tavşan",
+        "ırk":"Belçika Tavşanı",
+        "yas":1,
+        "img":"tavşan.jpg",
+        "telefon":"0532..76.....",
+        "eposta":"beyaz@sahiplen.com"
+    },
+
+    {
+        "id": 4,
+        "Ad":"Zeytin",
+        "tür":"kedi",
+        "ırk":"tekir",
+        "yas":10,
+        "img":"tekir.jpg",
+        "telefon":"053....56...",
+        "eposta":"zeytin@sahiplen.com"
+    },
+    {
+        "id": 5,
+        "Ad":"portakal",
+        "tür":"balık",
+        "ırk":"Japon-balığı",
+        "yas":1,
+        "img":"balık.jpg",
+        "telefon":"0531..33.....",
+        "eposta":"portakal@sahiplen.com"
+    },
+    {
+        "id": 6,
+        "Ad":"Fındık",
+        "tür":"kaplumbagı",
+        "ırk":"benekli",
+        "yas":4,
+        "img":"kaplumbaga.jpg",
+        "telefon":"053..45.43....",
+        "eposta":"fındık@sahiplen.com"
+    }
+]
